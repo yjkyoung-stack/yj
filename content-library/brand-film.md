@@ -24,6 +24,12 @@ Kia Service.
 
 #Kia #TrustinEveryMove #MovementThatInspires
 ```
+
+#### Disclaimer
+
+```
+Availability, features, app screens, and user interfaces may vary by country, vehicle model, trim level, software version, and mobile device, and may not be available at launch in all markets. Videos and images shown are for illustrative purposes only.
+```
 {% endtab %}
 
 {% tab title="Episode 01" %}
@@ -46,6 +52,12 @@ Trust in Every Move.
 
 #Kia #TrustinEveryMove #MovementThatInspires
 ```
+
+#### Disclaimer
+
+```
+Availability, features, app screens, and user interfaces may vary by country, vehicle model, trim level, software version, and mobile device, and may not be available at launch in all markets. Videos and images shown are for illustrative purposes only.
+```
 {% endtab %}
 
 {% tab title="Episode 02" %}
@@ -67,6 +79,12 @@ Own [transparent] care.
 Trust in Every Move.
 
 #Kia #TrustinEveryMove #MovementThatInspires
+```
+
+#### Disclaimer
+
+```
+Availability, features, app screens, and user interfaces may vary by country, vehicle model, trim level, software version, and mobile device, and may not be available at launch in all markets. Videos and images shown are for illustrative purposes only.
 ```
 {% endtab %}
 
@@ -111,6 +129,12 @@ Own [consistent] care.
 Trust in Every Move.
 
 #Kia #TrustinEveryMove #MovementThatInspires
+```
+
+#### Disclaimer
+
+```
+Availability, features, app screens, and user interfaces may vary by country, vehicle model, trim level, software version, and mobile device, and may not be available at launch in all markets. Videos and images shown are for illustrative purposes only.
 ```
 {% endtab %}
 {% endtabs %}
