@@ -7,7 +7,11 @@ noIndex: true
 Find everything you need for your social media activities in one place.\
 Explore content by month and download the materials you need for your local channels.
 
-### 2026.11
+### 2026.11 - VOL.2
+
+<table><thead><tr><th width="213.4608154296875">Category</th><th width="387.199951171875">Content</th><th>Date uploaded</th></tr></thead><tbody><tr><td><ol start="24"><li>Parts &#x26; Accessories</li></ol></td><td><a href="24.-parts-and-accessories-or-organized-for-the-drive.md">Organized for the Drive</a></td><td>26.11.30</td></tr><tr><td><ol start="25"><li>Winter Maintenance</li></ol></td><td><a href="25.-winter-maintenance-or-your-winter-maintenance-checklist.md">Your Winter Maintenance Checklist</a></td><td>26.11.30</td></tr><tr><td><ol start="26"><li>Connectivity</li></ol></td><td><a href="26.-connectivity-or-stay-connected-to-your-kia.md">Stay Connected to Your Kia</a></td><td>26.11.30</td></tr></tbody></table>
+
+### 2026.11 - VOL.1
 
 <table><thead><tr><th width="213.4608154296875">Category</th><th width="387.199951171875">Content</th><th>Date uploaded</th></tr></thead><tbody><tr><td><ol start="20"><li>Warranty</li></ol></td><td><a href="20.-warranty-or-kia-warranty-for-every-milestone.md">Kia Warranty for Every Milestone</a></td><td>26.11.13</td></tr><tr><td><ol start="21"><li>Service Expertise</li></ol></td><td><a href="21.-service-expertise-or-what-sets-kia-service-apart.md">What Sets Kia Service Apart</a></td><td>26.11.13</td></tr><tr><td><ol start="22"><li>Service Center</li></ol></td><td><a href="22.-service-center-or-what-to-expect-at-kia-service.md">What to Expect at Kia Service</a></td><td>26.11.13</td></tr><tr><td><ol start="23"><li>Digital Convenience</li></ol></td><td><a href="23.-digital-convenience-or-kia-how-to-know-your-kia-better.md">Kia How-To: Know Your Kia Better</a></td><td>26.11.13</td></tr></tbody></table>
 
