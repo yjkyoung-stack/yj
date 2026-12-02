@@ -9,7 +9,7 @@ Explore content by month and download the materials you need for your local chan
 
 ### 2026.11 - VOL.2
 
-<table><thead><tr><th width="213.4608154296875">Category</th><th width="387.199951171875">Content</th><th>Date uploaded</th></tr></thead><tbody><tr><td><ol start="24"><li>Parts &#x26; Accessories</li></ol></td><td><a href="24.-parts-and-accessories-or-organized-for-the-drive.md">Organized for the Drive</a></td><td>26.11.30</td></tr><tr><td><ol start="25"><li>Winter Maintenance</li></ol></td><td><a href="25.-winter-maintenance-or-your-winter-maintenance-checklist.md">Your Winter Maintenance Checklist</a></td><td>26.11.30</td></tr><tr><td><ol start="26"><li>Connectivity</li></ol></td><td><a href="26.-connectivity-or-stay-connected-to-your-kia.md">Stay Connected to Your Kia</a></td><td>26.11.30</td></tr></tbody></table>
+<table><thead><tr><th width="213.4608154296875">Category</th><th width="387.199951171875">Content</th><th>Date uploaded</th></tr></thead><tbody><tr><td><ol start="24"><li>Parts &#x26; Accessories</li></ol></td><td><a href="24.-parts-and-accessories-or-right-where-you-need-it.md">Right Where You Need It</a></td><td>26.11.30</td></tr><tr><td><ol start="25"><li>Winter Maintenance</li></ol></td><td><a href="25.-winter-maintenance-or-your-winter-maintenance-checklist.md">Your Winter Maintenance Checklist</a></td><td>26.11.30</td></tr><tr><td><ol start="26"><li>Connectivity</li></ol></td><td><a href="26.-connectivity-or-stay-connected-to-your-kia.md">Stay Connected to Your Kia</a></td><td>26.11.30</td></tr></tbody></table>
 
 ### 2026.11 - VOL.1
 
