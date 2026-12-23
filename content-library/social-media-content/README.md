@@ -7,6 +7,10 @@ noIndex: true
 Find everything you need for your social media activities in one place.\
 Explore content by month and download the materials you need for your local channels.
 
+### 2026.12
+
+<table><thead><tr><th width="213.4608154296875">Category</th><th width="387.199951171875">Content</th><th>Date uploaded</th></tr></thead><tbody><tr><td><ol start="27"><li>Season's Greetings</li></ol></td><td><a href="27.-seasons-greetings-or-seasons-greetings-from-kia.md">Season’s Greetings from Kia</a></td><td>26.12.dd</td></tr><tr><td><ol start="28"><li>Roadside Assistance</li></ol></td><td><a href="28.-roadside-assistance-or-worry-free-with-kia-roadside-assistance.md">Worry-Free with Kia Roadside Assistance</a></td><td>26.12.dd</td></tr><tr><td><ol start="29"><li>Digital Convenience</li></ol></td><td><a href="29.-digital-convenience-or-service-booking.md">Service Booking</a></td><td>26.12.dd</td></tr></tbody></table>
+
 ### 2026.11 - VOL.2
 
 <table><thead><tr><th width="213.4608154296875">Category</th><th width="387.199951171875">Content</th><th>Date uploaded</th></tr></thead><tbody><tr><td><ol start="24"><li>Parts &#x26; Accessories</li></ol></td><td><a href="24.-parts-and-accessories-or-right-where-you-need-it.md">Right Where You Need It</a></td><td>26.11.30</td></tr><tr><td><ol start="25"><li>Winter Maintenance</li></ol></td><td><a href="25.-winter-maintenance-or-your-winter-maintenance-checklist.md">Your Winter Maintenance Checklist</a></td><td>26.11.30</td></tr><tr><td><ol start="26"><li>Connectivity</li></ol></td><td><a href="26.-connectivity-or-stay-connected-to-your-kia.md">Stay Connected to Your Kia</a></td><td>26.11.30</td></tr></tbody></table>
