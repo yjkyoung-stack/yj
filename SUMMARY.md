@@ -37,7 +37,7 @@
   * [26. Connectivity | Stay Connected to Your Kia](content-library/social-media-content/26.-connectivity-or-stay-connected-to-your-kia.md)
   * [27. Season’s Greetings | Season’s Greetings from Kia](content-library/social-media-content/27.-seasons-greetings-or-seasons-greetings-from-kia.md)
   * [28. Roadside Assistance | Worry-Free with Kia Roadside Assistance](content-library/social-media-content/28.-roadside-assistance-or-worry-free-with-kia-roadside-assistance.md)
-  * [29. Digital Convenience | Service Booking](content-library/social-media-content/29.-digital-convenience-or-service-booking.md)
+  * [29. Digital Convenience | Book Your Service with Ease](content-library/social-media-content/29.-digital-convenience-or-book-your-service-with-ease.md)
   * [(삭제) 12. Eco-friendly Materials](content-library/social-media-content/12.-eco-friendly-materials.md)
 * [Brand Film](content-library/brand-film.md)
 * [Photo](content-library/photo.md)
