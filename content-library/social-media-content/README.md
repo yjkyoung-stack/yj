@@ -9,7 +9,7 @@ Explore content by month and download the materials you need for your local chan
 
 ### 2026.12
 
-<table><thead><tr><th width="213.4608154296875">Category</th><th width="387.199951171875">Content</th><th>Date uploaded</th></tr></thead><tbody><tr><td><ol start="27"><li>Season's Greetings</li></ol></td><td><a href="27.-seasons-greetings-or-seasons-greetings-from-kia.md">Season’s Greetings from Kia</a></td><td>26.12.dd</td></tr><tr><td><ol start="28"><li>Roadside Assistance</li></ol></td><td><a href="28.-roadside-assistance-or-worry-free-with-kia-roadside-assistance.md">Worry-Free with Kia Roadside Assistance</a></td><td>26.12.dd</td></tr><tr><td><ol start="29"><li>Digital Convenience</li></ol></td><td><a href="29.-digital-convenience-or-book-your-service-with-ease.md">Book Your Service with Ease</a></td><td>26.12.dd</td></tr></tbody></table>
+<table><thead><tr><th width="213.4608154296875">Category</th><th width="387.199951171875">Content</th><th>Date uploaded</th></tr></thead><tbody><tr><td><ol start="27"><li>Season's Greetings</li></ol></td><td><a href="27.-seasons-greetings-or-seasons-greetings-from-kia.md">Season’s Greetings from Kia</a></td><td>26.12.23</td></tr><tr><td><ol start="28"><li>Roadside Assistance</li></ol></td><td><a href="28.-roadside-assistance-or-worry-free-with-kia-roadside-assistance.md">Worry-Free with Kia Roadside Assistance</a></td><td>26.12.23</td></tr><tr><td><ol start="29"><li>Digital Convenience</li></ol></td><td><a href="29.-digital-convenience-or-book-your-service-with-ease.md">Book Your Service with Ease</a></td><td>26.12.23</td></tr></tbody></table>
 
 ### 2026.11 - VOL.2
 
